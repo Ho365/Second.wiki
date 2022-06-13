@@ -1,0 +1,2 @@
+* Daily cmdlets 
+** Get-ExchangeServer
